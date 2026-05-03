@@ -1,0 +1,9 @@
+dagster
+dagster-webserver
+pandas==2.1.4
+requests
+sqlalchemy<2.0
+psycopg2-binary
+prometheus-client
+pytest
+numpy==1.26.4
